@@ -1,0 +1,35 @@
+# Grille d'accords - Nés Pour La Légende
+
+**Tonalité :** Sol majeur (G)
+**Tempo :** 88 BPM
+
+[Intro]
+Em – C – G – D (x2)
+
+[Couplet 1]
+Em – C – G – D (x2)
+
+[Pré-refrain]
+C – G – Am – D
+
+[Refrain]
+G – D – Em – C (x2)
+
+[Couplet 2]
+Em – C – G – D (x2)
+
+[Pont]
+Am – C – G – D (x2)
+
+[Refrain final]
+G – D – Em – C (x2)
+
+[Outro]
+G – D – Em – C (tenue longue sur C)
+
+### Suggestions d'instruments :
+- Guitare électrique : Power chords (Em, C, G, D) avec distorsion légère.
+- Piano : Arpèges en Sol majeur pour l’intro et les couplets.
+- Batterie : Grosse caisse puissante, caisse claire marquée.
+- Basse : Ligne simple suivant les racines des accords (G, D, E, C).
+- Nappes : Synthé atmosphérique en Sol majeur pour le refrain.
